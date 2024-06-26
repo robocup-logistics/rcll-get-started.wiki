@@ -1,4 +1,4 @@
-Welcome to the [RoboCup Logistics League](ll.robocup.org).
+Welcome to the [RoboCup Logistics League](https://ll.robocup.org/).
 
 This repository bundles the documentation and setup details around the software used in the RCLL.
 
