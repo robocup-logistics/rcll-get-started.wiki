@@ -1,5 +1,7 @@
-# rcll-get-started
+Welcome to the [RoboCup Logistics League](ll.robocup.org).
+
 This repository bundles the documentation and setup details around the software used in the RCLL.
+
 ### General information
 Most of the software used in the RCLL can be found in the [github organization](https://github.com/robocup-logistics). 
 The docker images for the RCLL get published to the [quay](https://quay.io/organization/robocup-logistics).
