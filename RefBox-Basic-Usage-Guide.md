@@ -40,10 +40,10 @@ rc_pull
 This ensures your setup is always up to date with the latest features and fixes.
 
 ### Local Overrides
-For temporary or environment-specific changes, update `local_setup.sh`. For example, to use a different challenge configuration, add:
+For temporary or environment-specific changes, update `local_setup.sh` to include refbox arguments. For example, to use a different challenge configuration, add:
 
 ```
-export REFBOX_CONFIG_CHALLENGE=./../config/refbox/challenge_prod_c0.yaml
+export REFBOX_ARGS="--cfg-challenge challenge_prod_c0.yaml"
 ```
 
 This file is ignored by Git, making it safe for local experimentation. It is created when you first source `setup.sh`. 
@@ -64,7 +64,7 @@ This flexibility lets you fine-tune the Refbox for specific setups or experiment
 Most of the configuration parameters can also be changed via the refbox frontend. However, some configuration changes might lead to inconsistent states in the refbox world model and are thus advised to be only changed through the startup configuration parameter. This applies especially to the challenge modes. 
 
 ### Communication
-The refbox needs to communicate with each of the teams. Depending on your local network setup, the IP addresses for the peers need to be configured differently from the default. The corresponding default config file can be found in `config/refbox/comm`. You can either adapt this file, or create your own file with your local config. To configure the use of your own file you can either use the `REFBOX_CONFIG_COMM` environment variable or add the flag `--cfg-comm comm/<your_config_file>.yml` to your `REFBOX_ARGS`.
+The refbox needs to communicate with each of the teams. Depending on your local network setup, the IP addresses for the peers need to be configured differently from the default. The corresponding default config file can be found in `config/refbox/comm`. You can either adapt this file, or create your own file with your local config. To configure the use of your own file you can add the flag `--cfg-comm comm/<your_config_file>.yml` to your `REFBOX_ARGS`.
 
 ### Game 
 The game configuration handles the basic setup of the RCLL game to be played like field size and mirroring, randomization, game report usage, exploration, etc. 
@@ -83,22 +83,22 @@ llsfrb:
 If you configure `random-field: true`, a new field will be generated automatically at each startup. `random-orders: true`, randomizes the orders. With `store-to-report: "<report-name>"`, a game report can be created (or overwritten) in the mongodb database. These contain all events during the game, as well as the orders, the field layout, etc. 
 
 ### Challenges
-Challenges are managed via the config flag `--cfg-challenge` flag or the `REFBOX_CONFIG_CHALLENGE` variable. Each challenge has its own default configuration file that defines the specific rules and behaviors. They can be found in the `config/refbox/challenges/` directory.
+Challenges are managed via the config flag `--cfg-challenge` flag. Each challenge has its own default configuration file that defines the specific rules and behaviors. They can be found in the `config/refbox/challenges/` directory.
 
 For example, to enable the C0 Production Challenge, update `local_setup.sh`:
 ```
-export REFBOX_CONFIG_CHALLENGE=./../config/refbox/challenge_prod_c0.yaml
+export REFBOX_ARGS="--cfg-challenge challenge_prod_c0.yaml"
 ```
 
 You can add your own challenge files to the config/refbox directory or specify an external path.
 
 ### Machines
-Machine settings, including which MPS are active and their network and mode configurations, are controlled by the `REFBOX_CONFIG_MPS` variable or the `—cfg-mps` flag, respectively.
+Machine settings, including which MPS are active and their network and mode configurations, are controlled by the `—cfg-mps` flag, respectively.
 
 By default, a PLC connection is established to the MPS. This means that the refbox attempts to connect to the machines configured to be `active` using the provided IP address. To override this default behavior, for instance, to enable mockup mode, you can add your own configuration:
 
 ```
-export REFBOX_CONFIG_MPS=./path/to/your/mps_config.yaml
+export REFBOX_ARGS="--cfg-mps /path/to/your/mps_config.yaml"
 ```
 Alternatively, you can modify the default configuration file. 
 
