@@ -25,3 +25,5 @@ The rulebook for the RCLL can be found [here](https://github.com/robocup-logisti
 There are various libraries to make communication with the refbox easy, at the moment there is one for [Java](https://github.com/robocup-logistics/rcll-java) and one for [C++](https://github.com/fawkesrobotics/protobuf_comm). Here you can find an [example](https://github.com/lef98/rcll_refbox_comm_example) that is using the C++ lib.
 
 Also, there is a [ROS 2 driver](https://github.com/robocup-logistics/ros2-robotino) for the Festo Robotino platform (the former standard mobile platform of the league).
+
+All protobuf interfaces are stored in [rcll-protobuf-msgs](https://github.com/robocup-logistics/rcll-protobuf-msgs). You can find a detailed documentation on them [here](https://pkohout.github.io/rcll-protobuf-msgs/). In the refbox repository is a wiki entry giving a good overview of the communication, see this [link](https://github.com/robocup-logistics/rcll-refbox/wiki/Communication-Protocol#messages-sent-from-the-refbox)
