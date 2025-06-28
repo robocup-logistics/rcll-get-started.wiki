@@ -1,4 +1,6 @@
 Disclaimer: This entry is currently under development and features that are currently not in main branches of respective repositories.
+Please check out the brranch https://github.com/robocup-logistics/rcll-get-started/tree/tviehmann/improvements-from-labcegor2025 in the rcll-get-started repository when utilizing the simulator.
+
 # Task-Level Simulator
 
 The simulator lets users control a virtual set of robots using protobuf messages of type [AgentTask](https://github.com/robocup-logistics/rcll-protobuf-msgs/blob/main/AgentTask.proto).
