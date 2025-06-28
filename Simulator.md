@@ -18,7 +18,7 @@ export RC_SIMULATOR_START=true
 export REFBOX_TAG=tviehmann_confirm-ensure-team-consistency
 export SIMULATOR_TAG=twendt_fixes
 export SIMULATOR_FRONTEND_TAG=twendt_fixes
-export REFBOX_ARGS=" --no-default-cfg --cfg-mps mps/mqtt_new_mps.yaml --cfg-mongodb mongodb/enable_mongodb.yaml --cfg-comm comm/localhost_comm.yaml --cfg-team team/default_team.yaml --cfg-game game/default_game.yaml --cfg-main main/default_main.yaml"
+export REFBOX_ARGS=" --cfg-mps mps/mqtt_new_mps.yaml --cfg-mongodb mongodb/enable_mongodb.yaml --cfg-comm comm/localhost_comm.yaml --cfg-team team/default_team.yaml --cfg-game game/default_game.yaml --cfg-main main/default_main.yaml"
 ```
 **Note:** Currently, the sinmulator tag `twendt_fixes` is required as well as the refbox tag `tviehmann_confirm-ensure-team-consistency`.
 
