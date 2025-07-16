@@ -1,6 +1,3 @@
-Disclaimer: This entry is currently under development and features that are currently not in main branches of respective repositories.
-Please check out the brranch https://github.com/robocup-logistics/rcll-get-started/tree/tviehmann/improvements-from-labcegor2025 in the rcll-get-started repository when utilizing the simulator.
-
 # Task-Level Simulator
 
 The simulator lets users control a virtual set of robots using protobuf messages of type [AgentTask](https://github.com/robocup-logistics/rcll-protobuf-msgs/blob/main/AgentTask.proto).
@@ -15,12 +12,8 @@ THe simulator requires an mqtt broker to run. Additionally, the peer connection 
 export RC_MAGENTA=Carologistics
 export RC_MQTT_BROKER_START=true
 export RC_SIMULATOR_START=true
-export REFBOX_TAG=tviehmann_confirm-ensure-team-consistency
-export SIMULATOR_TAG=twendt_fixes
-export SIMULATOR_FRONTEND_TAG=twendt_fixes
 export REFBOX_ARGS=" --cfg-mps mps/mqtt_new_mps.yaml --cfg-mongodb mongodb/enable_mongodb.yaml --cfg-comm comm/localhost_comm.yaml --cfg-team team/default_team.yaml --cfg-game game/default_game.yaml --cfg-main main/default_main.yaml"
 ```
-**Note:** Currently, the sinmulator tag `twendt_fixes` is required as well as the refbox tag `tviehmann_confirm-ensure-team-consistency`.
 
 ## General Usage
 Similar to the communication with the refbox, the simulator has configurable send and receive ports for each robot. Send AgentTask messages to the simulator to trigger robot actions and listen to the incoming AgentTask messages that will indicate the outcome of the message.
